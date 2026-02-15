@@ -6,7 +6,7 @@ import {
 } from '../hooks/useTickets';
 import { StatusBadge } from './StatusBadge';
 import { format } from 'date-fns';
-import { MoreHorizontal, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { useState } from 'react';
 import { cn } from '../lib/utils';
 

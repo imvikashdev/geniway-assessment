@@ -1,7 +1,7 @@
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
-import { useCreateTicket, Priority, TicketStatus } from '../hooks/useTickets';
+import { useCreateTicket, Priority } from '../hooks/useTickets';
 import { X, Loader2, Plus, AlertCircle } from 'lucide-react';
 import { cn } from '../lib/utils';
 import { useState } from 'react';

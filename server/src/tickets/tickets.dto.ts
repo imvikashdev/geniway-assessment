@@ -15,24 +15,24 @@ export enum Priority {
 export class CreateTicketDto {
   @IsString()
   @IsNotEmpty()
-  customerName: string;
+  customerName!: string;
 
   @IsEmail()
-  customerEmail: string;
+  customerEmail!: string;
 
   @IsString()
   @IsNotEmpty()
-  subject: string;
+  subject!: string;
 
   @IsString()
   @IsNotEmpty()
-  description: string;
+  description!: string;
 
   @IsEnum(Priority)
-  priority: Priority;
+  priority!: Priority;
 }
 
 export class UpdateTicketStatusDto {
   @IsEnum(TicketStatus)
-  status: TicketStatus;
+  status!: TicketStatus;
 }
