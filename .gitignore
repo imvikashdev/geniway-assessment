@@ -1,0 +1,27 @@
+# Common
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Backend (NestJS)
+dist/
+coverage/
+*.db
+*.db-journal
+
+# Frontend (React/Vite)
+build/
+dist-client/
+.vite/ 
+
+# Prisma
+generated/
+d:\Workspace\my_projects\geniway-assessment\server\generated\
